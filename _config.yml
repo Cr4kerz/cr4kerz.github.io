@@ -81,7 +81,7 @@ theme_mode: dark
 cdn:
 
 # Upload a logo before enabling the avatar path.
-# avatar: /assets/img/avatar.png
+avatar: /avatar.png
 avatar:
 
 social_preview_image:
