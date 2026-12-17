@@ -1,6 +1,6 @@
 
 # ============================================================
-# CR4KERZ INFOSEC — SITE CONFIGURATION
+# DAILY INFOSEC — SITE CONFIGURATION
 # ============================================================
 
 theme: jekyll-theme-chirpy
@@ -22,7 +22,7 @@ description: >-
   network security, threat detection, security operations,
   and defensive cybersecurity.
 
-url: "https://dailyinfosec.github.io"
+url: "https://jbarefootsec.github.io"
 
 github:
   username: jbarefootsec
@@ -95,7 +95,7 @@ toc: true
 actions:
   edit_post:
     enabled: false
-    url: "https://github.com/jbarefootsec/dailyinfosec.github.io/edit/main"
+    url: "https://github.com/jbarefootsec/jbarefootsec.github.io/edit/main"
     static_url: false
 
 # ============================================================
