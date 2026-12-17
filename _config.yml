@@ -17,25 +17,25 @@ title: Daily InfoSec
 tagline: Vulnerability Research | Threat Intelligence
 
 description: >-
-  Cr4kerz InfoSec is an independent cybersecurity research
+  Daily InfoSec is an independent cybersecurity research
   platform focused on CVE analysis, vulnerability intelligence,
   network security, threat detection, security operations,
   and defensive cybersecurity.
 
-url: "https://cr4kerz.github.io"
+url: "https://jbarefootsec.github.io"
 
 github:
-  username: Cr4kerz
+  username: jbarefootsec
 
 twitter:
   username:
 
 social:
-  name: Cr4kerz InfoSec
+  name: Daily InfoSec
   email:
   fediverse_handle:
   links:
-    - https://github.com/Cr4kerz
+    - https://github.com/jbarefootsec
 
 # ============================================================
 # SEARCH ENGINE VERIFICATION
@@ -95,7 +95,7 @@ toc: true
 actions:
   edit_post:
     enabled: false
-    url: "https://github.com/Cr4kerz/cr4kerz.github.io/edit/main"
+    url: "https://github.com/Cr4kerz/jbarefootsec.github.io/edit/main"
     static_url: false
 
 # ============================================================
