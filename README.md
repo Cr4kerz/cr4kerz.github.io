@@ -1,39 +1,17 @@
-# Chirpy Starter
+# Daily InfoSec
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+[Read the blog](https://jbarefootsec.github.io/) · [Browse the archive](https://jbarefootsec.github.io/archives/) · [Subscribe via RSS](https://jbarefootsec.github.io/feed.xml)
 
-A minimal, ready-to-use template for creating a blog with the [**Chirpy**][chirpy] Jekyll theme. Get up and running in minutes with all critical files pre-configured.
+Daily InfoSec covers vulnerability research, threat intelligence, and defensive security. Each CVE breakdown starts with a plain-language explanation, explores the technical impact, and gives defenders practical steps to take.
 
-## Why This Starter Exists
+## Featured analysis
 
-When installing Chirpy through [RubyGems.org][gem], Jekyll can only read a subset of theme files (`_data`, `_layouts`, `_includes`, `_sass`, `assets`) and limited `_config.yml` options from the gem. As a result, users cannot enjoy the full out-of-the-box experience that Chirpy offers.
+[CVE-2026-87887 | Acronis Backup: When Permission Checks Fail](https://jbarefootsec.github.io/posts/cve-2026-87887-in-acronis-backup/)
 
-To unlock all features, the following files must be present in your Jekyll site:
+Daily Threat Rank (DTR) is an editorial assessment of remediation priority. Articles report the official CVSS score separately.
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
-```
+## Publishing
 
-This starter bundles those files from the latest **Chirpy** release along with a [CD][CD] workflow, so you can start writing immediately.
+Posts live in `_posts/`, navigation pages in `_tabs/`, and site settings in `_config.yml`. The [Build and Deploy workflow](https://github.com/jbarefootsec/jbarefootsec.github.io/actions) builds and tests the Jekyll site before publishing it to GitHub Pages from `main`.
 
-## Usage
-
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
-
-## Contributing
-
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
-
-## License
-
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+Built with [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) using [Chirpy Starter](https://github.com/cotes2020/chirpy-starter). See the [MIT license](LICENSE).
