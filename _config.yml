@@ -22,7 +22,7 @@ description: >-
   network security, threat detection, security operations,
   and defensive cybersecurity.
 
-url: "https://jbarefootsec.github.io"
+url: "https://dailyinfosec.github.io"
 
 github:
   username: jbarefootsec
@@ -95,7 +95,7 @@ toc: true
 actions:
   edit_post:
     enabled: false
-    url: "https://github.com/Cr4kerz/jbarefootsec.github.io/edit/main"
+    url: "https://github.com/jbarefootsec/dailyinfosec.github.io/edit/main"
     static_url: false
 
 # ============================================================
